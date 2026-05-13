@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="8.397" tests="1" skipped="0" failures="0" errors="0">
+<testcase classname="Add product in Amazon Website" name="Successful product" time="8.243">
+<system-out><![CDATA[
+Given user is on Amazon dashboard...........................................passed
+When user searches for product..............................................passed
+And add the product to cart.................................................passed
+Then user should see the product in Cart....................................passed
+]]></system-out>
+</testcase>
+</testsuite>
